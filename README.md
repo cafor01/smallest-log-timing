@@ -1,1 +1,0 @@
-# smallest-log-timing
