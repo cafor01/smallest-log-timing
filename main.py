@@ -1,0 +1,1 @@
+import os,re;i=os.getenv('MAKEFUN_INPUT_DIR','/input');o=os.getenv('MAKEFUN_OUTPUT_DIR','/output');f=os.listdir(i)[0];os.makedirs(o,511,1);d=open(i+'/'+f).read();print(sum(map(int,re.findall(r'took=(\d{1,30})ms',d))),file=open(o+'/'+f[:-3]+'.out','w'))
