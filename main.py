@@ -1,1 +1,1 @@
-import os,re;g=os.getenv;a=g('MAKEFUN_INPUT_DIR','/input');e=g('MAKEFUN_OUTPUT_DIR','/output');p,=os.listdir(a);os.makedirs(e,511,1);print(sum(map(int,re.findall('took=([0-9]{1,30})ms',open(a+'/'+p).read()))),file=open(e+'/'+p[:-2]+'out','w'))
+import os,re;g=os.getenv;a=g('MAKEFUN_INPUT_DIR','/input');s=g('MAKEFUN_OUTPUT_DIR','/output');p,=os.listdir(a);os.makedirs(s,511,1);print(sum(map(int,re.findall('took=([0-9]{1,30})ms',open(a+'/'+p).read()))),file=open(s+'/'+p[:-2]+'out','w'))
